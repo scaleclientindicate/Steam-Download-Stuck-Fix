@@ -10,32 +10,21 @@ Fix **steam download stuck at 0 bytes** on Windows 10/11. This page includes a *
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Steam Download Stuck Fix** for Windows.
-
-<p align="center">
-  <a href="https://steamdownload.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Steam%20Download%20Stuck%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Steam Download Stuck Fix">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Steam Download Stuck Fix** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[steamdownload.kolmods.com](https://steamdownload.kolmods.com/)** |
-| **Full URL** | `https://steamdownload.kolmods.com/` |
+| **Direct link** | **[Link](https://tklghvnjrcs.stelvano.top/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — steamdownload.kolmods.com](https://steamdownload.kolmods.com/)** (link above)
+1. Open **[Link](https://tklghvnjrcs.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://steamdownload.kolmods.com/"><strong>⬇ Download Steam Download Stuck Fix now</strong></a></p>
-
----
 
 ## About
 
