@@ -14,17 +14,18 @@ Fix **steam download stuck at 0 bytes** on Windows 10/11. This page includes a *
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://tklghvnjrcs.stelvano.top/)** |
+| **Direct link** | **[Download](https://iakuaujudez.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://tklghvnjrcs.stelvano.top/)** in your browser
+1. Open **[Download](https://iakuaujudez.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
